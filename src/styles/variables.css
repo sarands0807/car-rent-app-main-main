@@ -1,0 +1,20 @@
+:root {
+    --primary-color: #3a86ff;
+    --primary-gradient: linear-gradient(90deg, #3a86ff 0%, #8338ec 100%);
+    --secondary-color: #ffbe0b;
+    --accent-color: #ff006e;
+    --background-color: #f8fafc;
+    --surface-color: #fff;
+    --text-color: #22223b;
+    --muted-text: #6c757d;
+    --header-height: 70px;
+    --footer-height: 120px;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 16px rgba(58, 134, 255, 0.08);
+    --box-shadow-hover: 0 8px 24px rgba(131, 56, 236, 0.12);
+    --font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    --font-size-base: 17px;
+    --font-size-large: 24px;
+    --font-size-small: 14px;
+    --transition: 0.3s cubic-bezier(.4,2,.6,1);
+}

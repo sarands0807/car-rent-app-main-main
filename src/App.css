@@ -1,0 +1,93 @@
+/* Admin Dashboard Contrast Styles */
+.admin-dashboard {
+    color: #181818;
+    background: var(--background-color, #f8fafc);
+}
+.admin-dashboard h1, .admin-dashboard h2, .admin-dashboard h3, .admin-dashboard h4, .admin-dashboard h5, .admin-dashboard h6 {
+    color: #181818;
+}
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background: var(--background-color);
+    color: #111;
+    font-size: var(--font-size-base);
+    min-height: 100vh;
+    letter-spacing: 0.01em;
+    transition: background 0.3s;
+    background: var(--background-color, #f8fafc);}
+
+h1, h2, h3 {
+    color: #111;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    margin-bottom: 0.5em;
+}
+
+.container {
+    color: #22223b;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.navbar {
+    background: var(--primary-gradient);
+    color: #22223b;
+    padding: 18px 0;
+    box-shadow: var(--box-shadow);
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+}
+
+.navbar a {
+    color: #fff;
+    color: #22223b;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
+    transition: background var(--transition);
+}
+   
+.navbar a:hover {
+    background: var(--accent-color);
+    color: #fff;
+}
+
+.tagline {
+    text-align: center;
+    color: #22223b;
+    margin: 28px 0 18px 0;
+    color: #111;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.services, .best-selling, .special-offer {
+    background: var(--surface-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 32px;
+    padding: 24px;
+    color: #111;
+}
+
+.footer {
+    background: #fff;
+    color: #111;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer div {
+    flex: 1;
+    padding: 10px;
+}
+
+.footer a {
+    color: #111;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+    color: var(--primary-color);
+}

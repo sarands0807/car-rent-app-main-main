@@ -1,0 +1,132 @@
+.vehicle-card {
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 24px 18px 20px 18px;
+  margin: 18px;
+  background: var(--surface-color);
+  box-shadow: var(--box-shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
+  min-width: 260px;
+  max-width: 320px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: var(--box-shadow-hover);
+  z-index: 2;
+}
+
+.vehicle-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(58, 134, 255, 0.08);
+}
+
+
+.vehicle-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 12px 0 6px 0;
+  color: #111;
+  letter-spacing: 0.02em;
+}
+
+.vehicle-year,
+.vehicle-license,
+.vehicle-price {
+  font-size: 15px;
+  color: #111;
+  margin: 7px 0;
+}
+
+.book-button {
+  margin-top: 18px;
+  padding: 12px 28px;
+  background: var(--primary-gradient);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(58, 134, 255, 0.08);
+  transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.book-button:hover:not(:disabled) {
+  background: var(--accent-color);
+  color: #fff;
+  transform: scale(1.04);
+  box-shadow: var(--box-shadow-hover);
+}
+
+.book-button:disabled {
+  background: #ccc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.vehicle-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 12px 0 6px 0;
+  color: var(--primary-color);
+  letter-spacing: 0.02em;
+}
+
+.vehicle-year,
+.vehicle-license,
+.vehicle-price {
+  font-size: 15px;
+  color: var(--muted-text);
+  margin: 7px 0;
+}
+
+.book-button {
+  margin-top: 18px;
+  padding: 12px 28px;
+  background: var(--primary-gradient);
+  color: #fff;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(58, 134, 255, 0.08);
+  transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+
+.book-button:hover:not(:disabled) {
+  background: var(--accent-color);
+  color: #fff;
+  transform: scale(1.04);
+  box-shadow: var(--box-shadow-hover);
+}
+
+.book-button:disabled {
+  background: #ccc;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.book-button {
+  background-color: #e8491d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.book-button:hover {
+  background-color: #d0380f;
+}

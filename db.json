@@ -1,0 +1,318 @@
+{
+  "vehicles": [
+    {
+      "id": "1",
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2021,
+      "licensePlate": "ABC123",
+      "availabilityStatus": true,
+      "availability": 5,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaUscjfDF2ns5cfUtd09SGfxt71d6FIuN26g48wdbZEDlciVolNqGWl1th1Iob4a-WGyJI94ikxKpI353yWwhFEdCshULs6NMP7Yi4Tzw1&s=10",
+      "pricePerDay": 30,
+      "fuelType": "Petrol",
+      "transmission": "Automatic"
+    },
+    {
+      "id": "2",
+      "brand": "Honda",
+      "model": "Civic",
+      "year": 2020,
+      "licensePlate": "XYZ456",
+      "availabilityStatus": true,
+      "availability": 5,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpZbLxxkfSiN8_i6JGI_9ijzooP2A6KDyZGA&s",
+      "pricePerDay": 35,
+      "fuelType": "Petrol",
+      "transmission": "Manual"
+    },
+    {
+      "id": "3",
+      "brand": "Ford",
+      "model": "Escape",
+      "year": 2022,
+      "licensePlate": "LMN789",
+      "availabilityStatus": true,
+      "availability": 5,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQalK2nILxX_459nEWQZIhzEL7kB7AKbYNf4A&s",
+      "pricePerDay": 40,
+      "fuelType": "Hybrid",
+      "transmission": "Automatic"
+    },
+    {
+      "id": "4",
+      "brand": "Chevrolet",
+      "model": "Silverado",
+      "year": 2021,
+      "licensePlate": "DEF012",
+      "availabilityStatus": false,
+      "availability": 5,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4Xf92Skp2dZdVo2UcYBfT3W9Xk8RCbkmwQ&s",
+      "pricePerDay": 50,
+      "fuelType": "Diesel",
+      "transmission": "Automatic"
+    },
+    {
+      "id": "5",
+      "brand": "BMW",
+      "model": "5 Series",
+      "year": 2022,
+      "licensePlate": "GHI345",
+      "availabilityStatus": true,
+      "availability": 5,
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL_RM7YuhGdvngt61HnpiU0wXU-1ui52Dc8g&s",
+      "pricePerDay": 100,
+      "fuelType": "Petrol",
+      "transmission": "Automatic"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": 1,
+      "vehicleId": 1,
+      "startDate": "2026-02-15",
+      "endDate": "2026-02-18",
+      "status": "confirmed",
+      "totalPrice": 90,
+      "createdAt": "2026-02-12T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "vehicleId": 3,
+      "startDate": "2026-02-20",
+      "endDate": "2026-02-22",
+      "status": "confirmed",
+      "totalPrice": 80,
+      "createdAt": "2026-02-12T11:00:00Z"
+    },
+    {
+      "id": "1770915096980",
+      "bookingId": "BKG-400TBW4BH",
+      "userId": "1",
+      "vehicleId": 1,
+      "startDate": "2026-02-12",
+      "endDate": "2026-02-12",
+      "status": "confirmed",
+      "totalPrice": 30,
+      "createdAt": "2026-02-12T16:51:36.980Z"
+    },
+    {
+      "id": "1770915240416",
+      "bookingId": "BKG-VFWRBKRXP",
+      "userId": "1",
+      "vehicleId": 1,
+      "startDate": "2026-02-12",
+      "endDate": "2026-02-12",
+      "status": "confirmed",
+      "totalPrice": 30,
+      "createdAt": "2026-02-12T16:54:00.416Z"
+    },
+    {
+      "id": 1770960382520,
+      "bookingId": "BKG-NORFSSCJU",
+      "userId": "4a45",
+      "vehicleId": 1,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 30,
+      "createdAt": "2026-02-13T05:26:22.520Z"
+    },
+    {
+      "id": 1770961491164,
+      "bookingId": "BKG-RM088RSZN",
+      "userId": "admin",
+      "vehicleId": 5,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 100,
+      "createdAt": "2026-02-13T05:44:51.164Z"
+    },
+    {
+      "id": 1770961576925,
+      "bookingId": "BKG-1O1DT20SX",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T05:46:16.925Z"
+    },
+    {
+      "id": 1770961799439,
+      "bookingId": "BKG-C4AQGHS2E",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T05:49:59.439Z"
+    },
+    {
+      "id": 1770961932184,
+      "bookingId": "BKG-1MYS9DJFY",
+      "userId": "1",
+      "vehicleId": 1,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 30,
+      "createdAt": "2026-02-13T05:52:12.184Z"
+    },
+    {
+      "id": 1770963233493,
+      "bookingId": "BKG-HE3G823QP",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T06:13:53.494Z"
+    },
+    {
+      "id": 1770963254405,
+      "bookingId": "BKG-F2DFGMLUC",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T06:14:14.405Z"
+    },
+    {
+      "id": 1770965169739,
+      "bookingId": "BKG-EJIG3B34C",
+      "userId": "1",
+      "vehicleId": 5,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 100,
+      "createdAt": "2026-02-13T06:46:09.739Z"
+    },
+    {
+      "id": 1770965518233,
+      "bookingId": "BKG-KGPAUCKTF",
+      "userId": "1",
+      "vehicleId": "5",
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "confirmed",
+      "totalPrice": 100,
+      "createdAt": "2026-02-13T06:51:58.233Z"
+    },
+    {
+      "id": 1770965882298,
+      "bookingId": "BKG-2UZGLSCPJ",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T06:58:02.298Z"
+    },
+    {
+      "id": 1770965911754,
+      "bookingId": "BKG-47B1W576T",
+      "userId": "1",
+      "vehicleId": "2",
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T06:58:31.754Z"
+    },
+    {
+      "id": 1770973094255,
+      "bookingId": "BKG-HNSTD0NRS",
+      "userId": "1",
+      "vehicleId": 2,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 35,
+      "createdAt": "2026-02-13T08:58:14.255Z"
+    },
+    {
+      "id": 1770979459038,
+      "bookingId": "BKG-SHEQT8ZGF",
+      "userId": "1",
+      "vehicleId": "1",
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 30,
+      "createdAt": "2026-02-13T10:44:19.038Z"
+    },
+    {
+      "id": 1770983511054,
+      "bookingId": "BKG-P79H25XDY",
+      "userId": "1",
+      "vehicleId": 1,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 30,
+      "createdAt": "2026-02-13T11:51:51.054Z"
+    },
+    {
+      "id": 1770983593671,
+      "bookingId": "BKG-HK71FP5PU",
+      "userId": "1",
+      "vehicleId": 4,
+      "startDate": "2026-02-13",
+      "endDate": "2026-02-13",
+      "status": "pending",
+      "totalPrice": 50,
+      "createdAt": "2026-02-13T11:53:13.671Z"
+    }
+  ],
+  "cancellations": [
+    {
+      "id": "CNL-1",
+      "date": "2026-02-12",
+      "reason": "User requested cancellation."
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "hashed_password_1",
+      "phone": "+1234567890",
+      "address": "123 Main St",
+      "status": "active",
+      "createdAt": "2025-01-10T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "password": "hashed_password_2",
+      "phone": "+0987654321",
+      "address": "456 Oak Ave",
+      "status": "active",
+      "createdAt": "2025-02-05T09:30:00Z"
+    },
+    {
+      "id": "admin",
+      "username": "Admin",
+      "email": "admin@rentacar.com",
+      "password": "admin@123",
+      "phone": "",
+      "address": "",
+      "status": "active",
+      "role": "admin",
+      "createdAt": "2025-01-01T00:00:00Z"
+    }
+  ]
+}

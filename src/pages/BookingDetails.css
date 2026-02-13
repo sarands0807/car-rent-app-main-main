@@ -1,0 +1,80 @@
+.booking-details-container {
+  color: #a8bbc5;
+  font-size: 1.08rem;
+  background: #080707;
+  min-height: 100vh;
+  padding: 32px 0;
+}
+
+.booking-details-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.booking-details-card {
+  background: #181818;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0002;
+  padding: 20px 28px;
+  min-width: 260px;
+  max-width: 320px;
+  color: #110101;
+  font-size: 1.12rem;
+}
+
+.booking-details-card strong, .booking-details-card p {
+  color: #111010;
+  font-size: 1.12rem;
+}
+
+.booking-details-card p strong {
+  color: #3a86ff;
+}
+
+.booking-details-card .status-text {
+  color: #ffbe0b;
+  font-weight: bold;
+}
+.booking-details-card strong, .booking-details-card p {
+  color: #232526;
+}
+
+.booking-details-card p strong {
+  color: #3a86ff;
+}
+
+.booking-details-card .status-text {
+  color: #d7263d;
+  font-weight: bold;
+}
+.booking-details-list.horizontal-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+}
+
+.booking-details-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(58,134,255,0.15);
+  padding: 24px;
+  min-width: 240px;
+  max-width: 340px;
+  margin-bottom: 16px;
+  border: 2px solid #3a86ff;
+}
+
+.booking-details-card p {
+  color: #0f0a0a;
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.booking-details-card strong {
+  color: #3a86ff;
+}

@@ -1,0 +1,94 @@
+.register-container {
+  max-width: 400px;
+  margin: 64px auto 0 auto;
+  background: var(--card-bg, #232526);
+  color: var(--white, #fff);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+  padding: 48px 36px 36px 36px;
+  font-family: var(--font-family, 'Inter', Arial, sans-serif);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.register-container h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 32px;
+  letter-spacing: 0.04em;
+  color: var(--accent-color, #ff006e);
+  text-align: center;
+}
+
+.register-container form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.register-container label {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--primary-color, #3a86ff);
+}
+
+.register-container input[type="text"],
+.register-container input[type="email"],
+.register-container input[type="password"],
+.register-container input[type="tel"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #18191a;
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 8px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.register-container input:focus {
+  border: 1.5px solid var(--accent-color, #ff006e);
+}
+
+.register-container button[type="submit"] {
+  background: var(--accent-color, #ff006e);
+  color: #fff;
+  border: none;
+  border-radius: 100px;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 2px 12px rgba(255,0,110,0.12);
+  transition: background 0.2s, color 0.2s;
+}
+
+.register-container button[type="submit"]:hover {
+  background: #3a86ff;
+  color: #fff;
+}
+
+.register-container .error {
+  color: #ff3860;
+  background: #2d0909;
+  border-radius: 8px;
+  padding: 8px 0;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .register-container {
+    padding: 24px 8px;
+  }
+  .register-container h2 {
+    font-size: 24px;
+  }
+}
